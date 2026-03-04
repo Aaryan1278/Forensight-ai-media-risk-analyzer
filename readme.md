@@ -252,4 +252,4 @@ MIT License
 
 Developed by: Aaryan Vishwakarma
 
-Cybersecurity Engineer | AI Security Enthusiast
+Cybersecurity | AI Security Enthusiast

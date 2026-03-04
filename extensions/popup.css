@@ -1,0 +1,140 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  color: white;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  width: 400px;
+  min-height: 300px;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  padding: 20px;
+  text-align: center;
+  min-height: 300px;
+  display: flex;
+  flex-direction: column;
+}
+
+h1 {
+  margin: 0 0 5px 0;
+  font-size: 24px;
+  color: #60a5fa;
+}
+
+p {
+  margin: 5px 0;
+  font-size: 12px;
+  color: #cbd5e1;
+}
+
+input[type="file"] {
+  margin: 15px 0;
+  padding: 8px;
+  width: 100%;
+  box-sizing: border-box;
+  background: #1e293b;
+  border: 2px solid #334155;
+  border-radius: 5px;
+  color: white;
+}
+
+input[type="file"]::file-selector-button {
+  background: #2563eb;
+  color: white;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-right: 10px;
+}
+
+input[type="file"]::file-selector-button:hover {
+  background: #1d4ed8;
+}
+
+button {
+  background: #2563eb;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+  width: 100%;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+.hidden {
+  display: none;
+}
+
+#loader {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #60a5fa;
+  font-weight: bold;
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 0.6; }
+  50% { opacity: 1; }
+}
+
+#result {
+  margin-top: 15px;
+}
+
+.result-card {
+  background: rgba(37, 99, 235, 0.1);
+  border: 2px solid #2563eb;
+  border-radius: 8px;
+  padding: 15px;
+  margin-top: 10px;
+}
+
+.result-card h2 {
+  margin: 0 0 10px 0;
+  font-size: 16px;
+  color: #60a5fa;
+}
+
+.result-card p {
+  margin: 8px 0;
+  font-size: 13px;
+  text-align: left;
+}
+
+.risk-low {
+  color: #22c55e;
+  font-weight: bold;
+}
+
+.risk-medium {
+  color: #eab308;
+  font-weight: bold;
+}
+
+.risk-high {
+  color: #f97316;
+  font-weight: bold;
+}
+
+.risk-critical {
+  color: #ef4444;
+  font-weight: bold;
+}

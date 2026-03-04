@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "ForenSight - AI Media Risk Analyzer",
+  "version": "1.0",
+  "description": "Detect AI-generated and manipulated images.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "contextMenus"
+  ],
+  "host_permissions": [
+    "http://localhost:5000/*",
+    "http://*/*",
+    "https://*/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "ForenSight - AI Media Risk Analyzer"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
